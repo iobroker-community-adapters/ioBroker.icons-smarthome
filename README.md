@@ -47,5 +47,5 @@ Thanks to Roman Malashkov for creating the icons
 CC0-1.0
 
 
-Copyright (c) 2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
+Copyright (c) 2026-2027 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2023 jogibear9988 <jochen.kuehner@gmx.de>
